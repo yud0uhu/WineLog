@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Wine Log</title>
+    <link rel="icon" href="/assets/favicon-B6Ouz_TR.ico?v=1" />
+    <style>
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background-color: #f5f0e1;
+        color: #4b2e2e;
+        padding: 20px;
+      }
+      label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+      }
+      input,
+      select {
+        width: 100%;
+        padding: 6px 8px;
+        margin-top: 4px;
+        margin-bottom: 10px;
+        border: 1px solid #a67c52;
+        border-radius: 4px;
+        font-size: 14px;
+      }
+      button {
+        background-color: #8b0000;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      button:hover {
+        background-color: #a52a2a;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-CCf7tCgl.js"></script>
+  </head>
+  <body>
+    <h1>Wine Log</h1>
+
+    <label>ワイン名</label>
+    <input id="wine_name" placeholder="ワイン名" />
+
+    <label>ひとことメモ</label>
+    <select id="memo">
+      <option value="フルーティで飲みやすい">フルーティで飲みやすい</option>
+      <option value="酸味がしっかりしている">酸味がしっかりしている</option>
+      <option value="コクがあって重厚">コクがあって重厚</option>
+      <option value="食事とよく合う">食事とよく合う</option>
+      <option value="リピートしたい">リピートしたい</option>
+    </select>
+
+    <label>飲んだ場所</label>
+    <input id="shop_name" placeholder="飲んだ場所" />
+
+    <label>ワインの種類</label>
+    <select id="wine_type">
+      <option value="赤" selected>赤</option>
+      <option value="白">白</option>
+      <option value="ロゼ">ロゼ</option>
+      <option value="スパークリング">スパークリング</option>
+    </select>
+
+    <label>国</label>
+    <select id="country">
+      <option value="フランス" selected>フランス</option>
+      <option value="イタリア">イタリア</option>
+      <option value="日本">日本</option>
+      <option value="アメリカ">アメリカ</option>
+    </select>
+
+    <label>評価 (⭐️1-5)</label>
+    <select id="rating">
+      <option value="1">⭐️</option>
+      <option value="2">⭐⭐️</option>
+      <option value="3" selected>⭐⭐⭐️</option>
+      <option value="4">⭐⭐⭐⭐️</option>
+      <option value="5">⭐⭐⭐⭐⭐️</option>
+    </select>
+
+    <label>消費日</label>
+    <input id="consumed_at" type="date" value="2024-06-01" />
+
+    <label for="image">画像を選択</label>
+    <input type="file" id="image" accept="image/*" />
+    <button id="submitBtn">送信</button>
+
+  </body>
+</html>

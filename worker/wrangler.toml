@@ -1,0 +1,14 @@
+name = "wine-log-worker"
+main = "build/index.js"
+compatibility_date = "2026-01-03"
+workers_dev = true
+
+[build]
+command = "cargo install -q worker-build@^0.7 && worker-build --release"
+
+[[r2_buckets]]
+binding = "WINE_IMAGES"
+bucket_name = "wine-images"
+preview_bucket_name = "wine-images-dev"
+[vars]
+R2_PUBLIC_URL = "https://174e43b58ff72652ad928a6646c3e8d2.r2.cloudflarestorage.com/wine-images"

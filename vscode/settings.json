@@ -1,0 +1,4 @@
+{
+  "FSharp.fantomas.enable": true,
+  "FSharp.fantomas.formatOnSave": true
+}

@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "WineLog.fable-temp/1.0.0": {
+        "dependencies": {
+          "Fable.Core": "4.5.0"
+        },
+        "runtime": {
+          "WineLog.fable-temp.dll": {}
+        }
+      },
+      "Fable.Core/4.5.0": {
+        "runtime": {
+          "lib/netstandard2.0/Fable.Core.dll": {
+            "assemblyVersion": "4.5.0.0",
+            "fileVersion": "4.5.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WineLog.fable-temp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Fable.Core/4.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZcX8XN5sQZGCbrS8VYnsa/ynhrCBfpDyqDkTl33GTXOpgfKibxoq0+W0hCSbRzuukVNoLtqGL/B6+8yTNDXbNA==",
+      "path": "fable.core/4.5.0",
+      "hashPath": "fable.core.4.5.0.nupkg.sha512"
+    }
+  }
+}
