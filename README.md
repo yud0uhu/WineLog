@@ -1,13 +1,13 @@
 # 🍷 Wine Log
 
-![Wine Logn](./dis/asssets/logo.png)
+<img src="https://github.com/yud0uhu/WineLog/blob/main/dist/assets/logo.png?raw=true" alt="Wine Log Logo" width="250">
 自分が飲んだワインの記録をブラウザから Notion DB へ保存する Web ブラウザアプリケーション
 
 ---
 
 ## 技術構成
 
-| 層               | 技術                                  |
+| 担当層           | 使用技術                              |
 | ---------------- | ------------------------------------- |
 | フロントエンド   | Fable 4.28 (F# → TypeScript) + Vite   |
 | API 層 / Workers | Rust (`workers-rs`)                   |
